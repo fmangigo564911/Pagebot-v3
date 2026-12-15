@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pagebot | Gemini chat</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">Hello, there</h1>
+    <p class="subtitle">How can I help you today?</p>
+    <div class="suggestion-list">
+      <button class="suggestion">
+        <span class="text">Help me plan a game night with my 5 best friends for under $100.</span>
+        <span aria-hidden="true" class="icon material-symbols-rounded">draw</span>
+      </button>
+      <button class="suggestion">
+        <span class="text">What are the best tips to improve my public speaking skills?</span>
+        <span aria-hidden="true" class="icon material-symbols-rounded">lightbulb</span>
+      </button>
+      <button class="suggestion">
+        <span class="text">Explain how a browser loads a web page.</span>
+        <span aria-hidden="true" class="icon material-symbols-rounded">explore</span>
+      </button>
+      <button class="suggestion">
+        <span class="text">Write JavaScript code to sum all elements in an array.</span>
+        <span aria-hidden="true" class="icon material-symbols-rounded">code</span>
+      </button>
+    </div>
+  </header>
+  <main class="chat-list" role="log" aria-label="Conversation"></main>
+  <footer class="typing-area">
+    <form class="typing-form">
+      <div class="input-wrapper">
+        <input maxlength="4000" type="text" placeholder="Enter a prompt" aria-label="Prompt" class="typing-input" required>
+        <button type="submit" aria-label="Send" id="send-message-button" class="icon material-symbols-rounded">send</button>
+      </div>
+      <div class="action-buttons">
+        <button type="button" aria-label="Switch to light mode" id="theme-toggle-button" class="icon material-symbols-rounded">light_mode</button>
+        <button type="button" aria-label="Clear chat" id="delete-chat-button" class="icon material-symbols-rounded">delete</button>
+      </div>
+    </form>
+    <p class="disclaimer-text">Prompts go to Gemini. Chats are saved on this device. Double-check important answers.</p>
+  </footer>
+</body>
+</html>

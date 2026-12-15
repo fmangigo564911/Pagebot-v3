@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "api/index.js": { "includeFiles": "commands/**" }
+  },
+  "rewrites": [
+    { "source": "/webhook", "destination": "/api/index" },
+    { "source": "/api/chat", "destination": "/api/index" },
+    { "source": "/health", "destination": "/api/index" }
+  ]
+}
